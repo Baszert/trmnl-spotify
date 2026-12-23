@@ -6,6 +6,7 @@ static_data: ''
 polling_verb: get
 framework_version: 3.3.2
 serverless_language: ''
+refresh_interval_floor:
 polling_url: "https://api.spotify.com/v1/me/top/tracks?time_range={{ range }}&limit=5\r\nhttps://api.spotify.com/v1/me/top/artists?time_range={{ range }}&limit=6\r\nhttps://api.spotify.com/v1/me/player/recently-played?limit=1"
 polling_headers: authorization=Bearer {{ oauth_access_token }}
 polling_body: ''
